@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Chocolate</title>
+    <link rel="stylesheet" href="./css/main.css" />
   </head>
   <body>
     <header class="header">
@@ -11,7 +12,7 @@
         <a class="header__main" href="./index.html"
           >SIMPLY CHOCOLATE
           <svg class="header__logo">
-            <use></use>
+            <use href="./images/symbol-defs.svg#chocolate"></use>
           </svg>
         </a>
         <ul class="header__nav">
@@ -33,12 +34,14 @@
         </ul>
         <a href="" class="header__link">
           <svg class="header__icon">
-            <use></use>
+            <use href="./images/symbol-defs.svg#instagram"></use>
           </svg>
         </a>
         <a href="" class="header__link">
           <svg class="header__icon">
-            <use></use>
+            <use href="./images/symbol-defs.svg#twitter"></use>
+          </svg>
+        </a>
           </svg>
         </a>
       </div>
@@ -57,32 +60,32 @@
           <div class="scroll">
             <button class="about__scroll">
               <svg class="about__icon">
-                <use></use>
+                <use href="./images/symbol-defs.svg#down"></use>
               </svg>
             </button>
           </div>
         </div>
       </section>
-      <section>
+      <section class="info">
         <div class="container">
-          <div>
-            <svg>
-              <use></use>
+          <div class="info__taste">
+            <svg class="info__icon">
+              <use href="./images/symbol-defs.svg#chocolate"></use>
             </svg>
-            <h2>Own production</h2>
-            <p>
-              Crafted with the finest quality cocoa beans and a dedication to
-              perfection, each bite is a decadent experience that simply cannot
-              be matched. Savor the richness and complexity of our Unsurpassed
-              Taste and discover a new level of chocolate bliss.
+            <h2 class="info__title">Unsurpassed taste</h2>
+            <p class="info__text">
+              We take pride in our own production process, ensuring that every
+              step is carefully crafted to perfection. From selecting the finest
+              ingredients to handcrafting each piece, our attention to detail is
+              evident in every bite.
             </p>
           </div>
-          <div>
-            <svg>
-              <use></use>
+          <div class="info__price">
+            <svg class="info__icon">
+              <use href="./images/symbol-defs.svg#coin"></use>
             </svg>
-            <h2>Affordable price</h2>
-            <p>
+            <h2 class="info__title">Affordable price</h2>
+            <p class="info__text">
               Indulge in high-quality chocolate without breaking the bank with
               Simply Chocolate's selection of affordable treats. Enjoy
               mouth-watering truffles and velvety chocolate bars without
@@ -90,21 +93,275 @@
               affordable luxury today.
             </p>
           </div>
-          <div>
-            <svg>
-              <use></use>
+          <div class="info__production">
+            <svg class="info__icon">
+              <use href="./images/symbol-defs.svg#spoon"></use>
             </svg>
-            <h2>Unsurpassed taste</h2>
-            <p>
-              We take pride in our own production process, ensuring that every
-              step is carefully crafted to perfection. From selecting the finest
-              ingredients to handcrafting each piece, our attention to detail is
-              evident in every bite.
+            <h2 class="info__title">Own production</h2>
+            <p class="info__text">
+               Crafted with the finest quality cocoa beans and a dedication to
+              perfection, each bite is a decadent experience that simply cannot
+              be matched. Savor the richness and complexity of our Unsurpassed
+              Taste and discover a new level of chocolate bliss.
             </p>
           </div>
         </div>
       </section>
+      <section class="taste">
+        <div class="container">
+          <h2 class="taste__title">
+            IT ALL ADDS UP TO ONE
+            <span>EXCEPTIONAL TASTE</span> SENSATION
+          </h2>
+          <p class="taste__text">
+            At Simply Chocolate, we believe that the secret
+            to exceptional chocolate is in the details.
+            From the sourcing of the finest ingredients to
+            the careful crafting of each individual piece,
+            every step of our process adds up to one
+            exceptional taste sensation.
+          </p>
+          <ul class="taste__list">
+            <li class="taste__item">
+              <img class="taste__image" src="./images/chocolate.png" alt="pieces"/>
+              <h3 class="taste__subtitle">MILK CHOCOLATE</h3>
+            </li>
+            <li class="taste__item">
+              <img
+                class="taste__image" src="./images/milk.png" alt="milk"/>
+              <h3 class="taste__subtitle">MILK</h3>
+            </li>
+            <li class="taste__item">
+              <img class="taste__image" src="./images/nuts.png" alt="nuts"/>
+              <h3 class="taste__subtitle">NUTS</h3>
+            </li>
+            <li class="taste__item">
+              <img class="taste__image" src="./images/semi.png" alt="semi"/>
+              <h3 class="taste__subtitle">
+                SEMI- SWEET CHOCOLATE
+              </h3>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="made" id="made">
+        <div class="container">
+          <h2 class="made__title">
+            HOW IT'S <span>MADE?</span>
+          </h2>
+          <div class="made__content">
+            <img class="made__image" src="./images/chef.jpg" alt="bowl"/>
+            <div class="made__description">
+              <h3 class="made__subtitle">
+                Try our chocolates today and discover
+                the perfect balance of flavor
+              </h3>
+              <ul class="made__list">
+                <li class="made__item">
+                  Heat the milk in a saucepan without bringing
+                  it to a boil. Add sugar and cocoa powder.
+                </li>
+                <li class="made__item">
+                  At the same time, prepare a water bath.
+                  Melt the butter on it.
+                </li>
+                <li class="made__item">
+                  Mix the milk mixture and already liquid
+                  butter. Mix thoroughly with a silicone
+                  spatula until smooth.
+                </li>
+                <li class="made__item">
+                  Heat the mixture over low heat,
+                  stirring carefully.
+                </li>
+                <li class="made__item">
+                  Pour the chocolate into molds.
+                  Allow to cool and harden.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="products" id="products">
+        <div class="container">
+          <h2 class="products__title">
+            OUR <span>PRODUCTS</span>
+          </h2>
+          <ul class="products__list">
+            <li class="products__item">
+              <img class="products__image" src="./images/orange.png" alt="Orange dark chocolate"/>
+              <h3 class="products__name">ORANGE</h3>
+              <p class="products__type">Dark chocolate</p>
+              <button class="products__btn" type="button">45 UAH</button>
+            </li>
+            <li class="products__item">
+              <img class="products__image" src="./images/purple.png" alt="Apple and cranberry chocolate"/>
+              <h3 class="products__name">APPLE&CRANBERRY</h3>
+              <p class="products__type">Milk chocolate</p>
+              <button class="products__btn" type="button">50 UAH</button>
+            </li>
+            <li class="products__item">
+              <img class="products__image" src="./images/blue.png" alt="Lime and sea salt chocolate"/>
+              <h3 class="products__name">LIME&SEA SALT</h3>
+              <p class="products__type">Dark chocolate</p>
+              <button class="products__btn" type="button">66 UAH</button>
+            </li>
+            <li class="products__item">
+              <img class="products__image" src="./images/yellow.png" alt="Pineapple chocolate"/>
+              <h3 class="products__name">PINEAPPLE</h3>
+              <p class="products__type">Dark chocolate</p>
+              <button class="products__btn" type="button">54 UAH </button>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="top" id="top">
+        <div class="container">
+          <h2 class="top__title">
+            <span>TOP</span> SELLERS
+          </h2>
+          <ul class="top__list">
+            <li class="top__item">
+              <img
+                class="top__image" src="./images/coffee.png" alt="Chocolate with nuts"/>
+            </li>
+            <li class="top__item">
+              <img class="top__image" src="./images/honey.png" alt="Milk chocolate" />
+            </li>
+            <li class="top__item">
+              <img class="top__image" src="./images/chocotower.png" alt="Dark chocolate"/>
+            </li>
+          </ul>
+          <div class="top__bottom">
+            <p class="top__text">
+              Chocolate has a fascinating history.
+              Made from cacao beans, it has been enjoyed
+              for thousands of years. Today it remains
+              one of the world's favorite sweet treats.
+            </p>
+            <button class="top__btn" type="button">Buy now</button>
+          </div>
+        </div>
+      </section>
+      <section class="chocolate" id="chocolate">
+        <div class="container">
+          <h2 class="chocolate__title">
+            <span>CHOCOLATE</span> IS LOVED
+          </h2>
+          <ul class="chocolate__list">
+            <li class="chocolate__item">
+              <img class="chocolate__image" src="./images/victoria.png" alt="Victoria Dobrzhanska"/>
+              <h3 class="chocolate__name">
+                Victoria Dobrzhanska
+              </h3>
+              <p class="chocolate__text">
+                I love this chocolate bar. Perfect combination of light crispy wafer, covered in a thin layer chocolate.
+              </p>
+            </li>
+            <li class="chocolate__item">
+              <img class="chocolate__image" src="./images/nazar.png" alt="Nazar Babenko"/>
+              <h3 class="chocolate__name">
+                Nazar Babenko
+              </h3>
+              <p class="chocolate__text">
+                This chocolate confection is a delight! A delight! The wafer is light and crisp, the hazelnut cream is smooth, and the chocolate is good.
+              </p>
+            </li>
+            <li class="chocolate__item">
+              <img class="chocolate__image" src="./images/olena.png" alt="Olena Kampusch" />
+              <h3 class="chocolate__name">
+                Olena Kampusch
+              </h3>
+              <p class="chocolate__text">
+                 Chocolate is a family favourite treat. 
+                 Love the delicious smooth chocolate and
+                  the creaminess inside. 
+                  The wafer is soft but crunchy.
+              </p>
+            </li>
+          </ul>
+          <button class="chocolate__btn" type="button">
+            Leave a review
+          </button>
+        </div>
+      </section>
+      <section class="exploring">
+        <div class="container">
+          <h2 class="exploring__title">
+            EXPLORE OUR NEW CHOCOLATE FIRST
+          </h2>
+          <p class="exploring__text">
+            From the velvety texture to the rich and complex flavor, our New Chocolate is a true indulgence that will leave you craving more. Made with only the finest ingredients and handcrafted with the utmost care, each piece is a work of art that is sure to please.
+          </p>
+            <button class="exploring__btn" type="submit">
+              Subscribe
+            </button>
+          </form>
+        </div>
+      </section>
     </main>
-    <footer></footer>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__top">
+          <h2 class="footer__title">
+            <span>Chocolate</span> a delicious cure
+            for a bad day
+          </h2>
+          <div class="footer__contacts">
+            <h3 class="footer__subtitle">Contact us</h3>
+            <address class="footer__address">
+              <ul class="footer__contact-list">
+                <li>
+                   <a class="footer__contact-link"
+                    href="tel:+380684439426">
+                    +380 (68) 443-94-26
+                  </a>
+                </li>
+                <li>
+                    <a class="footer__contact-link"
+                    href="mailto:simplychoc@gmail.com">
+                    simplychoc@gmail.com
+                  </a>
+                </li>
+              </ul>
+              <svg class="footer__icon">
+                <use href="./images/symbol-defs.svg#instagram"></use>
+              </svg>
+              <svg class="footer__icon">
+                <use href="./images/symbol-defs.svg#twitter"></use>
+              </svg>
+            </address>
+          </div>
+        </div>
+        <nav class="footer__nav">
+          <ul class="footer__list">
+            <li class="footer__item">
+              <a class="footer__link" href="#home">Home</a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="#made">
+                How it's made?
+              </a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="#products">
+                Our products
+              </a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="#top">
+                Top sellers
+              </a>
+            </li>
+            <li class="footer__item">
+              <a class="footer__link" href="#chocolate">
+                Chocolate is loved
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
   </body>
 </html>
