@@ -1,0 +1,127 @@
+
+.made {
+    padding-bottom: 128px;
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    &__title {
+        text-align: center;
+        margin: 0;
+        margin-bottom: 50px;
+
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 117%;
+        letter-spacing: -0.03em;
+        text-transform: uppercase;
+        color: #111111;
+
+        span {
+            color: #fd9222;
+        }
+    }
+
+    &__content {
+        position: relative;
+        display: flex;
+        align-items: stretch;
+        gap: 20px;
+        width: 100%;
+    }
+
+    &__image {
+        display: block;
+        width: 600px;
+        height: 400px;
+        object-fit: cover;
+        flex-shrink: 0;
+        border-radius: 15px;
+        filter: brightness(70%);
+    }
+
+    &__icon {
+        position: absolute;
+        top: 200px;
+        left: 300px;
+        transform: translate(-50%, -50%);
+
+        width: 44px;
+        height: 44px;
+
+        fill: #ffffff;
+        z-index: 2;
+    }
+
+    &__description {
+        display: flex;
+        flex-direction: column;
+
+        width: 516px;
+        min-height: 400px;
+        box-sizing: border-box;
+
+        padding-top: 32px;
+        padding-left: 32px;
+        padding-right: 27px;
+        padding-bottom: 32px;
+
+        background-color: #ffffff;
+        border-radius: 15px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+
+    &__subtitle {
+        max-width: 350px;
+        margin: 0;
+        margin-bottom: 28px;
+
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 133%;
+        color: #111111;
+    }
+
+    &__list {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    &__item {
+        display: flex;
+        align-items: flex-start;
+        gap: 8px;
+
+        font-family: "Montserrat", sans-serif;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 129%;
+        letter-spacing: -0.02em;
+        color: #111111;
+
+        &::before {
+            content: "";
+            display: block;
+            flex-shrink: 0;
+
+            width: 8px;
+            height: 8px;
+            margin-top: 5px;
+
+            border-radius: 50%;
+            background-color: #4c4c4c;
+            border: 1px solid #eceded;
+            box-sizing: border-box;
+        }
+    }
+}

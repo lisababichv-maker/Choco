@@ -154,6 +154,9 @@
           </h2>
           <div class="made__content">
             <img class="made__image" src="./images/chef.jpg" alt="bowl"/>
+            <svg class="made__icon">
+              <use href="./images/symbol-defs.svg#play"></use>
+            </svg>
             <div class="made__description">
               <h3 class="made__subtitle">
                 Try our chocolates today and discover
@@ -186,67 +189,56 @@
           </div>
         </div>
       </section>
-      <section class="products" id="products">
-        <div class="container">
-          <h2 class="products__title">
-            OUR <span>PRODUCTS</span>
-          </h2>
-          <ul class="products__list">
-            <li class="products__item">
-              <img class="products__image" src="./images/orange.png" alt="Orange dark chocolate"/>
-              <h3 class="products__name">ORANGE</h3>
-              <p class="products__type">Dark chocolate</p>
-              <button class="products__btn" type="button">45 UAH</button>
-            </li>
-            <li class="products__item">
-              <img class="products__image" src="./images/purple.png" alt="Apple and cranberry chocolate"/>
-              <h3 class="products__name">APPLE&CRANBERRY</h3>
-              <p class="products__type">Milk chocolate</p>
-              <button class="products__btn" type="button">50 UAH</button>
-            </li>
-            <li class="products__item">
-              <img class="products__image" src="./images/blue.png" alt="Lime and sea salt chocolate"/>
-              <h3 class="products__name">LIME&SEA SALT</h3>
-              <p class="products__type">Dark chocolate</p>
-              <button class="products__btn" type="button">66 UAH</button>
-            </li>
-            <li class="products__item">
-              <img class="products__image" src="./images/yellow.png" alt="Pineapple chocolate"/>
-              <h3 class="products__name">PINEAPPLE</h3>
-              <p class="products__type">Dark chocolate</p>
-              <button class="products__btn" type="button">54 UAH </button>
-            </li>
-          </ul>
-        </div>
-      </section>
-      <section class="top" id="top">
-        <div class="container">
-          <h2 class="top__title">
-            <span>TOP</span> SELLERS
-          </h2>
-          <ul class="top__list">
-            <li class="top__item">
-              <img
-                class="top__image" src="./images/coffee.png" alt="Chocolate with nuts"/>
-            </li>
-            <li class="top__item">
-              <img class="top__image" src="./images/honey.png" alt="Milk chocolate" />
-            </li>
-            <li class="top__item">
-              <img class="top__image" src="./images/chocotower.png" alt="Dark chocolate"/>
-            </li>
-          </ul>
-          <div class="top__bottom">
-            <p class="top__text">
-              Chocolate has a fascinating history.
-              Made from cacao beans, it has been enjoyed
-              for thousands of years. Today it remains
-              one of the world's favorite sweet treats.
-            </p>
-            <button class="top__btn" type="button">Buy now</button>
-          </div>
-        </div>
-      </section>
+<section class="products" id="products">
+  <div class="container">
+    <h2 class="products__title">
+      OUR <span>PRODUCTS</span>
+    </h2>
+    <div class="products__slider">
+      <div class="products__zone products__zone--left"></div>
+      <div class="products__zone products__zone--right"></div>
+      <div class="products__viewport">
+        <ul class="products__list">
+          <li class="products__item">
+            <img class="products__image" src="./images/orange.png" alt="Orange dark chocolate"/>
+            <h3 class="products__name">ORANGE</h3>
+            <p class="products__type">Dark chocolate</p>
+            <button class="products__btn" type="button">45 UAH</button>
+          </li>
+          <li class="products__item">
+            <img class="products__image" src="./images/purple.png" alt="Apple and cranberry chocolate"/>
+            <h3 class="products__name">APPLE&CRANBERRY</h3>
+            <p class="products__type">Milk chocolate</p>
+            <button class="products__btn" type="button">50 UAH</button>
+          </li>
+          <li class="products__item">
+            <img class="products__image" src="./images/blue.png" alt="Lime and sea salt chocolate"/>
+            <h3 class="products__name">LIME&SEA SALT</h3>
+            <p class="products__type">Dark chocolate</p>
+            <button class="products__btn" type="button">66 UAH</button>
+          </li>
+          <li class="products__item">
+            <img class="products__image" src="./images/yellow.png" alt="Pineapple chocolate"/>
+            <h3 class="products__name">PINEAPPLE</h3>
+            <p class="products__type">Dark chocolate</p>
+            <button class="products__btn" type="button">54 UAH</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="products__pagination">
+      <span class="products__dot products__dot--active"></span>
+      <span class="products__dot"></span>
+      <span class="products__dot"></span>
+      <span class="products__dot"></span>
+      <span class="products__dot"></span>
+      <span class="products__dot"></span>
+      <span class="products__dot"></span>
+      <span class="products__dot"></span>
+    </div>
+  </div>
+</section>
+
       <section class="chocolate" id="chocolate">
         <div class="container">
           <h2 class="chocolate__title">
