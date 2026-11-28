@@ -1,74 +1,67 @@
 .header {
-  padding-top: 24px;
-  padding-bottom: 32px;
+    padding-top: 24px;
+    padding-bottom: 32px;
 
-  .container {
-    max-width: 1200px;
-    padding-left: 16px;
-    padding-right: 16px;
-    display: flex;
-    align-items: center;
-  }
-
-  &__main {
-    display: flex;
-    align-items: center;
-    gap: 4px;
-
-    color: #111111;
-    font-size: 18px;
-    font-weight: 700;
-    line-height: 1.1;
-    letter-spacing: -0.03em;
-    white-space: nowrap;
-  }
-
-  &__logo {
-    width: 24px;
-    height: 24px;
-    fill: none;
-    stroke: currentColor;
-  }
-
-  &__nav {
-    display: flex;
-    align-items: center;
-    gap: 24px;
-  }
-
-  &__link {
-    color: #111111;
-    font-size: 14px;
-    font-weight: 500;
-    line-height: 1.14;
-    letter-spacing: -0.02em;
-    transition: color 250ms ease;
-
-    &:hover,
-    &:focus {
-      color: #fd9222;
+    .container {
+        display: flex;
+        align-items: center;
     }
-  }
 
-  &__nav + &__link {
-    margin-left: 90px;
-  }
+    &__main {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        flex-shrink: 0;
+        white-space: nowrap;
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 700;
+        font-style: italic;
+        font-size: 18px;
+        line-height: 111%;
+        letter-spacing: -0.03em;
+        color: #111111;
+    }
 
-  > .container > &__link:last-child {
-    margin-left: 18px;
-  }
+    &__logo {
+        width: 24px;
+        height: 24px;
+        fill: #fd9222;
+    }
 
-  &__icon {
-    display: block;
-    width: 24px;
-    height: 24px;
-    fill: none;
-    stroke: currentColor;
-    transition: stroke 250ms ease;
-  }
+    &__nav {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        margin-left: 188px;
+        margin-top: 0;
+        margin-bottom: 0;
+        padding: 0;
+    }
 
-  &__link:hover &__icon,
-  &__link:focus &__icon {
-    stroke: #fd9222;
-  }
+    &__link {
+        display: flex;
+        align-items: center;
+        white-space: nowrap;
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 114%;
+        letter-spacing: -0.02em;
+        color: #111111;
+    }
+
+    &__nav + &__link {
+        margin-left: 137px;
+    }
+
+    &__nav + &__link + &__link {
+        margin-left: 18px;
+    }
+
+    &__icon {
+        width: 24px;
+        height: 24px;
+        stroke: #1e1823;
+        fill: none;
+    }
 }
