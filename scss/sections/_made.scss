@@ -6,6 +6,7 @@
         display: flex;
         flex-direction: column;
         align-items: center;
+        box-sizing: border-box;
     }
 
     &__title {
@@ -22,15 +23,17 @@
         color: #111111;
 
         span {
-            color: #fd9222;
+            color: #FD9222;
         }
     }
 
     &__content {
         position: relative;
+
         display: flex;
         align-items: stretch;
         gap: 20px;
+
         width: 100%;
     }
 
@@ -38,23 +41,35 @@
         display: block;
         width: 600px;
         height: 400px;
+
         object-fit: cover;
         flex-shrink: 0;
+
         border-radius: 15px;
         filter: brightness(70%);
+
+        transition: filter 250ms ease;
     }
 
     &__icon {
         position: absolute;
         top: 200px;
         left: 300px;
+
         transform: translate(-50%, -50%);
 
         width: 44px;
         height: 44px;
 
-        fill: #ffffff;
+        fill: #FFFFFF;
         z-index: 2;
+        cursor: pointer;
+
+        transition: transform 250ms ease;
+
+        &:hover {
+            transform: translate(-50%, -50%) scale(1.15);
+        }
     }
 
     &__description {
@@ -70,13 +85,14 @@
         padding-right: 27px;
         padding-bottom: 32px;
 
-        background-color: #ffffff;
+        background-color: #FFFFFF;
         border-radius: 15px;
         box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
     }
 
     &__subtitle {
         max-width: 350px;
+
         margin: 0;
         margin-bottom: 28px;
 
@@ -122,6 +138,153 @@
             background-color: #4c4c4c;
             border: 1px solid #eceded;
             box-sizing: border-box;
+        }
+    }
+
+
+    // ==========================
+    // TABLET
+    // ==========================
+
+    @media (max-width: 1199px) {
+        padding-bottom: 100px;
+
+        .container {
+            width: 100%;
+            max-width: 768px;
+
+            margin: 0 auto;
+            padding-left: 77px;
+            padding-right: 77px;
+        }
+
+        &__title {
+            margin-bottom: 50px;
+        }
+
+        &__content {
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+
+            width: 100%;
+            max-width: 614px;
+        }
+
+        &__image {
+            width: 100%;
+            max-width: 614px;
+            height: 400px;
+        }
+
+        &__icon {
+            top: 200px;
+            left: 50%;
+
+            width: 44px;
+            height: 44px;
+        }
+
+        &__description {
+            width: 100%;
+            max-width: 614px;
+            min-height: 356px;
+
+            padding: 32px;
+        }
+
+        &__subtitle {
+            max-width: 350px;
+            margin-bottom: 28px;
+        }
+
+        &__list {
+            width: 100%;
+            max-width: 550px;
+            gap: 18px;
+        }
+
+        &__item {
+            gap: 8px;
+        }
+    }
+
+
+    // ==========================
+    // MOBILE
+    // ==========================
+
+    @media (max-width: 767px) {
+        padding-bottom: 72px;
+
+        .container {
+            width: 100%;
+            max-width: 375px;
+
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+
+        &__title {
+            margin-bottom: 32px;
+
+            font-size: 20px;
+            line-height: 120%;
+        }
+
+        &__content {
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+
+            max-width: 335px;
+        }
+
+        &__image {
+            width: 100%;
+            max-width: 335px;
+            height: 500px;
+        }
+
+        &__icon {
+            top: 250px;
+            left: 50%;
+
+            width: 35px;
+            height: 35px;
+        }
+
+        &__description {
+            width: 100%;
+            max-width: 335px;
+            min-height: 456px;
+
+            padding-top: 20px;
+            padding-left: 14px;
+            padding-right: 14px;
+            padding-bottom: 20px;
+        }
+
+        &__subtitle {
+            max-width: 307px;
+            margin-bottom: 20px;
+        }
+
+        &__list {
+            width: 100%;
+            max-width: 307px;
+            gap: 18px;
+        }
+
+        &__item {
+            gap: 8px;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        &__icon,
+        &__image {
+            transition: none;
         }
     }
 }

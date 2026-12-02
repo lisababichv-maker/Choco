@@ -1,0 +1,862 @@
+
+.modal {
+    position: fixed;
+    inset: 0;
+
+    width: calc(100% - 40px);
+    max-width: 609px;
+    max-height: 90dvh;
+
+    margin: auto;
+
+    padding-top: 48px;
+    padding-bottom: 48px;
+    padding-left: 48px;
+    padding-right: 48px;
+
+    box-sizing: border-box;
+
+    overflow-y: auto;
+
+    border: none;
+    border-radius: 15px;
+    background-color: #FAFAFA;
+
+    font-family: "Montserrat", sans-serif;
+    color: #111111;
+
+    &::backdrop {
+        background-color: rgba(0, 0, 0, 0.6);
+    }
+
+    &__close {
+        position: absolute;
+        top: 24px;
+        right: 24px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: 28px;
+        height: 28px;
+
+        padding: 0;
+        border: none;
+        background-color: transparent;
+
+        font-size: 26px;
+        color: #111111;
+
+        cursor: pointer;
+        transition: color 250ms ease;
+
+        &:hover,
+        &:focus-visible {
+            color: #FD9222;
+        }
+    }
+
+    &__title {
+        margin: 0;
+        margin-bottom: 32px;
+
+        font-size: 24px;
+        font-weight: 600;
+        line-height: 117%;
+        text-align: center;
+
+        span {
+            color: #FD9222;
+        }
+    }
+
+    &__viewport {
+        width: 100%;
+    }
+
+    &__list {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+
+        list-style: none;
+
+        margin: 0;
+        margin-bottom: 40px;
+        padding: 0;
+    }
+
+    &__item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        flex: 1;
+        min-width: 0;
+
+        padding-top: 24px;
+        padding-bottom: 18px;
+        padding-left: 20px;
+        padding-right: 20px;
+
+        box-sizing: border-box;
+
+        background-color: #FFFFFF;
+        border: 1px solid rgba(17, 17, 17, 0.1);
+        border-radius: 15px;
+    }
+
+    &__image {
+        display: block;
+        width: 100%;
+        height: 107px;
+        border: 1px solid rgba(17, 17, 17, 0.1);
+border-radius: 15px;
+width: 160px;
+height: 196px;
+        object-fit: contain;
+        margin-bottom: 14px;
+        border-radius: 8px;
+    }
+
+    &__weight {
+        width: 96px;
+        height: 33px;
+
+        border: 1px solid rgba(17, 17, 17, 0.1);
+        border-radius: 100px;
+
+        background-color: #FAFAFA;
+        color: #111111;
+
+        font-family: "Montserrat", sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+
+        cursor: pointer;
+
+        transition:
+            background-color 250ms ease,
+            color 250ms ease;
+
+        &:hover,
+        &.is-selected {
+            background-color: #FD9222;
+            color: #FFFFFF;
+        }
+    }
+
+    &__pagination {
+        display: none;
+    }
+
+    &__dot {
+        width: 13px;
+        height: 13px;
+
+        padding: 0;
+        border: none;
+        border-radius: 50%;
+
+        background-color: rgba(17, 17, 17, 0.1);
+
+        cursor: pointer;
+
+        &--active {
+            width: 28px;
+            border-radius: 100px;
+            background-color: #FD9222;
+        }
+    }
+
+    &__form {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    &__label {
+        display: block;
+
+        margin-bottom: 8px;
+
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 129%;
+    }
+
+    &__personal {
+        display: flex;
+        gap: 20px;
+
+        margin-bottom: 18px;
+
+        .modal__input {
+            width: calc((100% - 20px) / 2);
+            margin-bottom: 0;
+        }
+    }
+
+    &__input {
+        display: block;
+
+        width: 100%;
+        height: 66px;
+
+        box-sizing: border-box;
+
+        padding-left: 24px;
+        padding-right: 24px;
+
+        margin-bottom: 18px;
+
+        border: 1px solid rgba(17, 17, 17, 0.1);
+        border-radius: 13px;
+
+        background-color: transparent;
+
+        font-family: "Montserrat", sans-serif;
+        font-size: 18px;
+        color: #111111;
+
+        &::placeholder {
+            color: rgba(17, 17, 17, 0.4);
+        }
+
+        &:focus {
+            outline: 1px solid #FD9222;
+            border-color: #FD9222;
+        }
+    }
+
+    &__phone {
+        display: flex;
+        align-items: center;
+
+        margin-bottom: 18px;
+
+        border: 1px solid rgba(17, 17, 17, 0.1);
+        border-radius: 13px;
+
+        .modal__input {
+            min-width: 0;
+            border: none;
+            margin-bottom: 0;
+        }
+
+        &:focus-within {
+            border-color: #FD9222;
+        }
+    }
+
+    &__code {
+        display: block;
+        flex-shrink: 0;
+
+        padding-left: 18px;
+        padding-right: 14px;
+
+        border-right: 1px solid rgba(17, 17, 17, 0.1);
+
+        font-size: 18px;
+        font-weight: 500;
+    }
+
+    &__textarea {
+        width: 100%;
+        height: 137px;
+
+        box-sizing: border-box;
+
+        padding-top: 22px;
+        padding-bottom: 22px;
+        padding-left: 24px;
+        padding-right: 24px;
+
+        margin-bottom: 18px;
+
+        border: 1px solid rgba(17, 17, 17, 0.1);
+        border-radius: 13px;
+
+        background-color: transparent;
+
+        resize: none;
+
+        font-family: "Montserrat", sans-serif;
+        font-size: 18px;
+
+        &:focus {
+            outline: 1px solid #FD9222;
+            border-color: #FD9222;
+        }
+    }
+
+    &__submit {
+        align-self: flex-start;
+
+        width: 133px;
+        height: 45px;
+
+        border: none;
+        border-radius: 100px;
+
+        background-color: #FD9222;
+        color: #FFFFFF;
+
+        font-family: "Montserrat", sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+
+        cursor: pointer;
+
+        transition:
+            background-color 250ms ease,
+            color 250ms ease;
+
+        &:hover,
+        &:focus-visible {
+            background-color: #FCF1E0;
+            color: #FD9222;
+        }
+    }
+
+
+    // ==========================
+    // MOBILE
+    // ==========================
+
+    @media (max-width: 767px) {
+        max-width: 311px;
+
+        padding-top: 32px;
+        padding-bottom: 32px;
+        padding-left: 24px;
+        padding-right: 24px;
+
+        &__close {
+            top: 14px;
+            right: 14px;
+
+            width: 24px;
+            height: 24px;
+            font-size: 22px;
+        }
+
+        &__title {
+            font-size: 20px;
+            margin-bottom: 32px;
+        }
+
+        &__viewport {
+            overflow-x: auto;
+
+            scroll-snap-type: x mandatory;
+            scrollbar-width: none;
+
+            &::-webkit-scrollbar {
+                display: none;
+            }
+        }
+
+        &__list {
+            justify-content: flex-start;
+
+            width: 100%;
+            gap: 16px;
+
+            margin-bottom: 0;
+        }
+
+        &__item {
+            flex: 0 0 100%;
+
+            padding-top: 24px;
+            padding-bottom: 24px;
+            padding-left: 20px;
+            padding-right: 20px;
+
+            scroll-snap-align: start;
+        }
+
+        &__image {
+            width: 167px;
+            height: 148px;
+            max-width: 100%;
+        }
+
+        &__pagination {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 13px;
+
+            margin-top: 14px;
+            margin-bottom: 32px;
+        }
+
+        &__personal {
+            flex-direction: column;
+            gap: 14px;
+
+            .modal__input {
+                width: 100%;
+            }
+        }
+
+        &__label {
+            font-size: 12px;
+        }
+
+        &__input {
+            height: 45px;
+
+            padding-left: 18px;
+            padding-right: 18px;
+
+            font-size: 14px;
+            border-radius: 8px;
+        }
+
+        &__phone {
+            border-radius: 8px;
+        }
+
+        &__code {
+            font-size: 14px;
+
+            padding-left: 12px;
+            padding-right: 8px;
+        }
+
+        &__textarea {
+            height: 91px;
+
+            padding-top: 14px;
+            padding-bottom: 14px;
+            padding-left: 18px;
+            padding-right: 18px;
+
+            font-size: 14px;
+            border-radius: 8px;
+        }
+
+        &__submit {
+            width: 109px;
+            height: 41px;
+        }
+    }
+}
+
+.review-modal {
+    max-width: 517px;
+
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-left: 40px;
+    padding-right: 40px;
+
+    &__title {
+        max-width: 310px;
+
+        margin-top: 0;
+        margin-bottom: 40px;
+
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 117%;
+        letter-spacing: -0.03em;
+        text-transform: uppercase;
+        color: #111111;
+
+        span {
+            color: #FD9222;
+        }
+    }
+
+    &__form {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    @media (max-width: 767px) {
+        max-width: 311px;
+
+        padding-top: 32px;
+        padding-bottom: 32px;
+        padding-left: 24px;
+        padding-right: 24px;
+
+        &__title {
+            max-width: 255px;
+
+            font-size: 20px;
+            line-height: 120%;
+
+            margin-bottom: 32px;
+        }
+    }
+}
+
+
+.subscribe-modal {
+    position: fixed;
+    inset: 0;
+
+    width: calc(100% - 40px);
+    max-width: 538px;
+    max-height: 90dvh;
+
+    margin: auto;
+
+    padding-top: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+
+    box-sizing: border-box;
+
+    border: none;
+    border-radius: 15px;
+    background-color: #FFFFFF;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    &::backdrop {
+        background-color: rgba(0, 0, 0, 0.6);
+    }
+
+    &__close {
+        position: absolute;
+        top: 24px;
+        right: 24px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: 28px;
+        height: 28px;
+
+        padding-top: 0;
+        padding-bottom: 0;
+        padding-left: 0;
+        padding-right: 0;
+
+        border: none;
+        background-color: transparent;
+
+        font-size: 24px;
+        color: #FFFFFF;
+
+        cursor: pointer;
+        transition: color 250ms ease;
+
+        &:hover,
+        &:focus-visible {
+            color: #FD9222;
+        }
+    }
+
+    &__image {
+        width: 100%;
+        height: 196px;
+
+        background-image: url("../images/cooking.jpg");
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    &__content {
+        padding-top: 40px;
+        padding-bottom: 40px;
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+
+    &__title {
+        max-width: 300px;
+
+        margin-top: 0;
+        margin-bottom: 28px;
+
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 117%;
+        letter-spacing: -0.03em;
+        text-transform: uppercase;
+        color: #111111;
+
+        span {
+            color: #FD9222;
+        }
+    }
+
+    &__form {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+
+        width: 100%;
+    }
+
+    &__input {
+        flex: 1;
+        min-width: 0;
+
+        height: 52px;
+
+        box-sizing: border-box;
+
+        padding-left: 24px;
+        padding-right: 24px;
+
+        border: 1px solid rgba(17, 17, 17, 0.1);
+        border-radius: 25px;
+
+        font-family: "Montserrat", sans-serif;
+        font-size: 18px;
+        color: #111111;
+
+        &::placeholder {
+            color: rgba(17, 17, 17, 0.4);
+        }
+
+        &:focus {
+            outline: 1px solid #FD9222;
+            border-color: #FD9222;
+        }
+    }
+
+    &__btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+
+        width: 137px;
+        height: 52px;
+
+        border: none;
+        border-radius: 100px;
+        background-color: #FD9222;
+
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+        font-size: 14px;
+        color: #FFFFFF;
+
+        cursor: pointer;
+
+        transition: color 250ms ease,
+                    background-color 250ms ease;
+
+        &:hover,
+        &:focus-visible {
+            background-color: #FCF1E0;
+            color: #FD9222;
+        }
+    }
+
+    @media (max-width: 767px) {
+        max-width: 311px;
+
+        &__close {
+            top: 14px;
+            right: 14px;
+
+            width: 24px;
+            height: 24px;
+        }
+
+        &__image {
+            height: 169px;
+        }
+
+        &__content {
+            padding-top: 32px;
+            padding-bottom: 32px;
+            padding-left: 24px;
+            padding-right: 24px;
+        }
+
+        &__title {
+            width: 260px;
+            max-width: 100%;
+
+            font-size: 20px;
+            line-height: 120%;
+
+            margin-bottom: 24px;
+        }
+
+        &__form {
+            position: relative;
+            gap: 0;
+        }
+
+        &__input {
+            width: 100%;
+            height: 45px;
+
+            padding-left: 18px;
+            padding-right: 98px;
+
+            font-size: 14px;
+        }
+
+        &__btn {
+            position: absolute;
+            top: 0;
+            right: 0;
+
+            width: 100px;
+            height: 45px;
+        }
+    }
+}
+
+
+.success-modal {
+    position: fixed;
+    inset: 0;
+
+    width: calc(100% - 40px);
+    max-width: 516px;
+    min-height: 414px;
+    max-height: 90dvh;
+
+    margin: auto;
+
+    padding-top: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+
+    box-sizing: border-box;
+
+    border: none;
+    border-radius: 15px;
+    background-color: #FD9222;
+
+    overflow: hidden;
+
+    &::backdrop {
+        background-color: rgba(0, 0, 0, 0.6);
+    }
+
+    &__close {
+        position: absolute;
+        top: 24px;
+        right: 24px;
+        z-index: 2;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: 40px;
+        height: 40px;
+
+        border: none;
+        border-radius: 50%;
+        background-color: #FCF1E0;
+
+        color: #FD9222;
+        font-size: 24px;
+
+        cursor: pointer;
+
+        transition: color 250ms ease,
+                    background-color 250ms ease;
+
+        &:hover {
+            background-color: #FFFFFF;
+            color: #111111;
+        }
+    }
+
+    &__image {
+        position: absolute;
+        bottom: -30px;
+        left: -60px;
+
+        width: 280px;
+        height: 340px;
+
+        object-fit: contain;
+        transform: rotate(-15deg);
+    }
+
+    &__content {
+        position: relative;
+        z-index: 1;
+
+        padding-top: 150px;
+        padding-bottom: 80px;
+        padding-left: 170px;
+        padding-right: 40px;
+    }
+
+    &__title {
+        margin-top: 0;
+        margin-bottom: 8px;
+
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 117%;
+        text-transform: uppercase;
+        color: #FCF1E0;
+    }
+
+    &__text {
+        margin-top: 0;
+        margin-bottom: 0;
+
+        font-family: "Montserrat", sans-serif;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 129%;
+        color: #FFFFFF;
+    }
+
+    @media (max-width: 767px) {
+        max-width: 311px;
+        min-height: 350px;
+
+        &__close {
+            top: 14px;
+            right: 14px;
+
+            width: 28px;
+            height: 28px;
+
+            font-size: 18px;
+        }
+
+        &__image {
+            width: 180px;
+            height: 230px;
+
+            bottom: -15px;
+            left: -50px;
+        }
+
+        &__content {
+            padding-top: 100px;
+            padding-bottom: 60px;
+            padding-left: 100px;
+            padding-right: 24px;
+        }
+
+        &__title {
+            font-size: 20px;
+            line-height: 120%;
+        }
+    }
+}

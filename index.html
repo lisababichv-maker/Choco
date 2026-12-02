@@ -45,10 +45,42 @@
             <use href="./images/symbol-defs.svg#twitter"></use>
           </svg>
         </a>
-          </svg>
-        </a>
+        <button class="header__lines" type="button" aria-label="Open menu">
+    <svg class="header__lines-icon" viewBox="0 0 27 19">
+        <path
+            d="M1.25 9.25H25.25M1.25 1.25H25.25M1.25 17.25H25.25"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+        />
+    </svg>
+</button>
       </div>
     </header>
+    <div class="mobile-menu" id="mobile-menu">
+    <button class="mobile-menu__close" type="button" aria-label="Close menu">✕</button>
+    <ul class="mobile-menu__nav">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#made">How it's made?</a></li>
+        <li><a href="#products">Our products</a></li>
+        <li><a href="#top">Top sellers</a></li>
+        <li><a href="#chocolate">Chocolate is loved</a></li>
+    </ul>
+    <div class="mobile-menu__social">
+        <a href="#" aria-label="Instagram">
+            <svg>
+                <use href="./images/symbol-defs.svg#instagram"></use>
+            </svg>
+        </a>
+        <a href="#" aria-label="Twitter">
+            <svg>
+            <use href="./images/symbol-defs.svg#twitter"></use>
+            </svg>
+        </a>
+    </div>
+</div>
     <main>
       <section class="about">
         <div class="container">
@@ -110,43 +142,104 @@
           </div>
         </div>
       </section>
-      <section class="taste">
-        <div class="container">
-          <h2 class="taste__title">
-            IT ALL ADDS UP TO ONE EXCEPTIONAL
-            <span> TASTE</span> SENSATION
-          </h2>
-          <p class="taste__text">
-            At Simply Chocolate, we believe that the secret
-            to exceptional chocolate is in the details.
-            From the sourcing of the finest ingredients to
-            the careful crafting of each individual piece,
-            every step of our process adds up to one
-            exceptional taste sensation.
+
+<section class="taste">
+  <div class="container">
+    <h2 class="taste__title">
+      IT ALL ADDS UP TO ONE EXCEPTIONAL
+      <span>TASTE</span> SENSATION
+    </h2>
+    <p class="taste__text">
+      At Simply Chocolate, we believe that the secret
+      to exceptional chocolate is in the details.
+      From the sourcing of the finest ingredients to
+      the careful crafting of each individual piece,
+      every step of our process adds up to one
+      exceptional taste sensation.
+    </p>
+    <ul class="taste__list">
+      <li class="taste__item" tabindex="0">
+        <img class="taste__image" src="./images/chocolate.png" alt="pieces"/>
+        <h3 class="taste__subtitle">MILK CHOCOLATE</h3>
+        <div class="taste__overlay">
+          <h3 class="taste__heading">MILK CHOCOLATE</h3>
+          <div class="taste__tags">
+            <span class="taste__tag">chocolate</span>
+            <span class="taste__tag">the benefits</span>
+          </div>
+          <p class="taste__description">
+            Milk chocolate is a delicious combination
+            of cocoa, milk and sugar. Its smooth texture
+            and sweet, creamy flavor make it one of
+            the most popular types of chocolate.
           </p>
-          <ul class="taste__list">
-            <li class="taste__item">
-              <img class="taste__image" src="./images/chocolate.png" alt="pieces"/>
-              <h3 class="taste__subtitle">MILK CHOCOLATE</h3>
-            </li>
-            <li class="taste__item">
-              <img
-                class="taste__image" src="./images/milk.png" alt="milk"/>
-              <h3 class="taste__subtitle">MILK</h3>
-            </li>
-            <li class="taste__item">
-              <img class="taste__image" src="./images/nuts.png" alt="nuts"/>
-              <h3 class="taste__subtitle">NUTS</h3>
-            </li>
-            <li class="taste__item">
-              <img class="taste__image" src="./images/semi.png" alt="semi"/>
-              <h3 class="taste__subtitle">
-                SEMI- SWEET CHOCOLATE
-              </h3>
-            </li>
-          </ul>
         </div>
-      </section>
+      </li>
+
+      <li class="taste__item" tabindex="0">
+        <img class="taste__image"
+             src="./images/milk.png"
+             alt="milk"/>
+        <h3 class="taste__subtitle">MILK</h3>
+        <div class="taste__overlay">
+          <h3 class="taste__heading">MILK</h3>
+          <div class="taste__tags">
+            <span class="taste__tag">milk</span>
+            <span class="taste__tag">the benefits</span>
+          </div>
+          <p class="taste__description">
+            Milk is a nutritious ingredient that contains
+            calcium, protein and essential vitamins.
+            It gives chocolate its delicate, smooth
+            and creamy texture.
+          </p>
+        </div>
+      </li>
+      <li class="taste__item" tabindex="0">
+        <img class="taste__image"
+             src="./images/nuts.png"
+             alt="nuts"/>
+        <h3 class="taste__subtitle">NUTS</h3>
+        <div class="taste__overlay">
+          <h3 class="taste__heading">NUTS</h3>
+          <div class="taste__tags">
+            <span class="taste__tag">nuts</span>
+            <span class="taste__tag">the benefits</span>
+          </div>
+          <p class="taste__description">
+            Nuts are a natural source of healthy fats,
+            protein, vitamins and fiber. They add
+            a delicious crunchy texture and a rich
+            flavor to chocolate.
+          </p>
+        </div>
+      </li>
+      <li class="taste__item" tabindex="0">
+        <img class="taste__image" src="./images/semi.png" alt="semi"/>
+        <h3 class="taste__subtitle">
+          SEMI-SWEET CHOCOLATE
+        </h3>
+        <div class="taste__overlay">
+          <h3 class="taste__heading">
+            SEMI-SWEET CHOCOLATE
+          </h3>
+          <div class="taste__tags">
+            <button class="taste__tag">sweet chocolate</button>
+            <button class="taste__tag">the benefits</button>
+          </div>
+          <p class="taste__description">
+            Semi-sweet chocolate has a rich cocoa flavor
+            and a pleasant balance between bitterness
+            and sweetness. It is perfect for desserts,
+            baking or simply enjoying on its own.
+          </p>
+        </div>
+      </li>
+
+    </ul>
+  </div>
+</section>
+
       <section class="made" id="made">
         <div class="container">
           <h2 class="made__title">
@@ -188,65 +281,93 @@
             </div>
           </div>
         </div>
-      </section>
+
+
+
+
+ </section>
+
 <section class="products" id="products">
   <div class="container">
+
     <h2 class="products__title">
       OUR <span>PRODUCTS</span>
     </h2>
-    <div class="products__slider">
-      <div class="products__zone products__zone--left"></div>
-      <div class="products__zone products__zone--right"></div>
-      <div class="products__viewport">
-        <ul class="products__list">
-          <li class="products__item">
-            <img class="products__image" src="./images/orange.png" alt="Orange dark chocolate"/>
-            <h3 class="products__name">ORANGE</h3>
-            <p class="products__type">Dark chocolate</p>
-            <button class="products__btn" type="button">45 UAH</button>
-          </li>
-          <li class="products__item">
-            <img class="products__image" src="./images/purple.png" alt="Apple and cranberry chocolate"/>
-            <h3 class="products__name">APPLE&CRANBERRY</h3>
-            <p class="products__type">Milk chocolate</p>
-            <button class="products__btn" type="button">50 UAH</button>
-          </li>
-          <li class="products__item">
-            <img class="products__image" src="./images/blue.png" alt="Lime and sea salt chocolate"/>
-            <h3 class="products__name">LIME&SEA SALT</h3>
-            <p class="products__type">Dark chocolate</p>
-            <button class="products__btn" type="button">66 UAH</button>
-          </li>
-          <li class="products__item">
-            <img class="products__image" src="./images/yellow.png" alt="Pineapple chocolate"/>
-            <h3 class="products__name">PINEAPPLE</h3>
-            <p class="products__type">Dark chocolate</p>
-            <button class="products__btn" type="button">54 UAH</button>
-          </li>
-        </ul>
-      </div>
+    <div class="products__viewport">
+    <ul class="products__list">
+      <li class="products__item">
+        <img class="products__image" src="./images/orange.png" alt="Orange dark chocolate"/>
+        <h3 class="products__name">ORANGE</h3>
+        <p class="products__type">Dark chocolate</p>
+        <button class="products__btn" type="button">45 UAH</button>
+      </li>
+
+      <li class="products__item">
+        <img class="products__image" src="./images/purple.png" alt="Apple and cranberry chocolate"/>
+        <h3 class="products__name">APPLE&CRANBERRY</h3>
+        <p class="products__type">Milk chocolate</p>
+        <button class="products__btn" type="button">50 UAH</button>
+      </li>
+      <li class="products__item">
+        <img class="products__image" src="./images/blue.png" alt="Lime and sea salt chocolate"/>
+        <h3 class="products__name">LIME&SEA SALT</h3>
+        <p class="products__type">Dark chocolate</p>
+        <button class="products__btn" type="button">66 UAH</button>
+      </li>
+      <li class="products__item">
+        <img class="products__image" src="./images/yellow.png" alt="Pineapple chocolate"/>
+        <h3 class="products__name">PINEAPPLE</h3>
+        <p class="products__type">Dark chocolate</p>
+        <button class="products__btn" type="button">54 UAH</button>
+      </li>
+    </ul>
     </div>
-    <div class="products__pagination">
-      <span class="products__dot products__dot--active"></span>
-      <span class="products__dot"></span>
-      <span class="products__dot"></span>
-      <span class="products__dot"></span>
-      <span class="products__dot"></span>
-      <span class="products__dot"></span>
-      <span class="products__dot"></span>
-      <span class="products__dot"></span>
+<div class="products__pagination" aria-hidden="true">
+    <span class="products__dot products__dot--active"></span>
+    <span class="products__dot"></span>
+    <span class="products__dot"></span>
+    <span class="products__dot"></span>
+</div>
+</section>
+
+<section class="top" id="top">
+  <div class="container">
+    <h2 class="top__title">
+      <span>TOP</span> SELLERS
+    </h2>
+    <ul class="top__list">
+      <li class="top__item">
+        <img  class="top__image" src="./images/coffee.png"  alt="Chocolate with nuts"/>
+      </li>
+      <li class="top__item">
+        <img  class="top__image" src="./images/honey.png" alt="Milk chocolate"
+        />
+      </li>
+      <li class="top__item">
+        <img class="top__image" src="./images/chocotower.png" alt="Dark chocolate" />
+      </li>
+    </ul>
+    <div class="top__bottom">
+      <p class="top__text">
+        Crazy enough chocolate originates from a bean
+        just like the coffee bean called Cacao.
+        Cacao has been around for thousands of years
+        and was first discovered by the Native
+        American tribe called the Mayans.
+      </p>
+      <button class="top__btn" type="button"> Buy now </button>
     </div>
   </div>
 </section>
-
       <section class="chocolate" id="chocolate">
         <div class="container">
           <h2 class="chocolate__title">
             <span>CHOCOLATE</span> IS LOVED
           </h2>
+          <div class="chocolate__viewport">
           <ul class="chocolate__list">
             <li class="chocolate__item">
-              <img class="chocolate__image" src="./images/victoria.png" alt="Victoria Dobrzhanska"/>
+              <img class="chocolate__image" src="./images/victoria.jpg" alt="Victoria Dobrzhanska"/>
               <h3 class="chocolate__name">
                 Victoria Dobrzhanska
               </h3>
@@ -255,7 +376,7 @@
               </p>
             </li>
             <li class="chocolate__item">
-              <img class="chocolate__image" src="./images/nazar.png" alt="Nazar Babenko"/>
+              <img class="chocolate__image" src="./images/nazar.jpg" alt="nazar Babenko"/>
               <h3 class="chocolate__name">
                 Nazar Babenko
               </h3>
@@ -264,9 +385,8 @@
               </p>
             </li>
             <li class="chocolate__item">
-              <img class="chocolate__image" src="./images/olena.png" alt="Olena Kampusch" />
-              <h3 class="chocolate__name">
-                Olena Kampusch
+              <img class="chocolate__image" src="./images/olena.jpg" alt="Olena Kampusch" />
+              <h3 class="chocolate__name">Olena Kampusch
               </h3>
               <p class="chocolate__text">
                  Chocolate is a family favourite treat. 
@@ -276,6 +396,15 @@
               </p>
             </li>
           </ul>
+          </div>
+<div class="chocolate__pagination">
+    <button class="chocolate__dot chocolate__dot--active"
+          type="button" aria-label="Review 1"></button>
+    <button class="chocolate__dot"
+        type="button" aria-label="Review 2"></button>
+    <button class="chocolate__dot"
+            type="button" aria-label="Review 3"></button>
+</div>
           <button class="chocolate__btn" type="button">
             Leave a review
           </button>
@@ -289,10 +418,7 @@
           <p class="exploring__text">
             From the velvety texture to the rich and complex flavor, our New Chocolate is a true indulgence that will leave you craving more. Made with only the finest ingredients and handcrafted with the utmost care, each piece is a work of art that is sure to please.
           </p>
-            <button class="exploring__btn" type="submit">
-              Subscribe
-            </button>
-          </form>
+            <button class="exploring__btn" type="submit">Subscribe</button>
         </div>
       </section>
     </main>
@@ -314,8 +440,7 @@
                   </a>
                 </li>
                 <li>
-                    <a class="footer__contact-link"
-                    href="mailto:simplychoc@gmail.com">
+          <a class="footer__contact-link" href="mailto:simplychoc@gmail.com">
                     simplychoc@gmail.com
                   </a>
                 </li>
@@ -327,7 +452,7 @@
                 <use href="./images/symbol-defs.svg#twitter"></use>
               </svg>
             </address>
-          </div>
+      </div>
         </div>
         <nav class="footer__nav">
           <ul class="footer__list">
@@ -337,11 +462,6 @@
             <li class="footer__item">
               <a class="footer__link" href="#made">
                 How it's made?
-              </a>
-            </li>
-            <li class="footer__item">
-              <a class="footer__link" href="#products">
-                Our products
               </a>
             </li>
             <li class="footer__item">
@@ -358,5 +478,218 @@
         </nav>
       </div>
     </footer>
+
+<dialog class="modal" id="buy-modal">
+    <button class="modal__close"
+            type="button"
+            aria-label="Close modal">
+        ✕
+    </button>
+    <h2 class="modal__title">
+        <span>BUY</span> NOW
+    </h2>
+    <div class="modal__viewport">
+        <ul class="modal__list">
+            <li class="modal__item">
+              <img class="modal__image" src="./images/coffee.png"  alt="Chocolate with nuts"/>
+                <button class="modal__weight"
+                        type="button">
+                    100 g
+                </button>
+            </li>
+            <li class="modal__item">
+                <img class="modal__image" src="./images/honey.png" alt="Milk chocolate"/>
+                <button class="modal__weight"
+                        type="button">
+                    200 g
+                </button>
+            </li>
+            <li class="modal__item">
+                <img class="modal__image" src="./images/chocotower.png" alt="Dark chocolate"/>
+                <button class="modal__weight"
+                        type="button">
+                    300 g
+                </button>
+            </li>
+
+        </ul>
+    </div>
+
+    <div class="modal__pagination">
+        <button class="modal__dot modal__dot--active"
+                type="button"
+            aria-label="Product 1"></button>
+        <button class="modal__dot"
+                type="button"
+             aria-label="Product 2"></button>
+        <button class="modal__dot"
+                type="button"
+   aria-label="Product 3"></button>
+    </div>
+    <form class="modal__form">
+        <label class="modal__label">
+            Personal information
+        </label>
+        <div class="modal__personal">
+            <input class="modal__input"
+                   type="text"
+                   placeholder="Name"
+                   aria-label="Name"
+                   required/>
+            <input class="modal__input"
+                   type="text"
+                   placeholder="Surname"
+                   aria-label="Surname"
+                   required/>
+        </div>
+
+
+        <label class="modal__label" for="buy-email">
+            Email
+        </label>
+        <input class="modal__input"
+               id="buy-email"
+               type="email"
+               placeholder="Enter your email"
+               required/>
+        <label class="modal__label" for="buy-phone">
+            Phone number
+        </label>
+        <div class="modal__phone">
+            <span class="modal__code">UJA +380</span>
+            <input class="modal__input"
+                   id="buy-phone"
+                   type="tel"
+                   placeholder="Phone number"
+                   required/>
+        </div>
+
+        <label class="modal__label">
+            Card number
+        </label>
+
+        <input class="modal__input"
+               type="text"
+               placeholder="Demo card number"
+               disabled/>
+
+        <label class="modal__label" for="buy-comment">
+            Comment
+        </label>
+
+        <textarea class="modal__textarea"
+                  id="buy-comment"
+                  placeholder="Enter text"></textarea>
+
+        <button class="modal__submit" type="submit">
+            Submit
+        </button>
+    </form>
+</dialog>
+
+<dialog class="modal review-modal" id="review-modal">
+    <button class="modal__close"
+            type="button"
+            aria-label="Close modal">
+        ✕
+    </button>
+
+    <h2 class="review-modal__title">
+        LEAVE A REVIEW ABOUT
+        <span>OUR CHOCOLATE</span>
+    </h2>
+
+    <form class="review-modal__form">
+
+        <input class="modal__input"
+               type="text"
+               placeholder="Name"
+               aria-label="Name"
+               required/>
+        <input class="modal__input"
+               type="email"
+               placeholder="Email"
+               aria-label="Email"
+               required/>
+
+        <div class="modal__phone">
+            <span class="modal__code">🇺🇦 +380</span>
+
+            <input class="modal__input"
+                   type="tel"
+                   placeholder="Phone number"
+                   aria-label="Phone number"
+                   required/>
+        </div>
+        <textarea class="modal__textarea"
+                  placeholder="Enter text"
+                  aria-label="Your review"
+                  required></textarea>
+        <button class="modal__submit" type="submit">
+            Send
+        </button>
+
+    </form>
+</dialog>
+
+
+<dialog class="subscribe-modal" id="subscribe-modal">
+
+    <button class="subscribe-modal__close"
+            type="button"
+            aria-label="Close modal">
+        ✕
+    </button>
+    <div class="subscribe-modal__image"></div>
+
+    <div class="subscribe-modal__content">
+
+        <h2 class="subscribe-modal__title">
+            EXPLORE OUR
+            <span>NEW CHOCOLATE</span> FIRST!
+        </h2>
+        <form class="subscribe-modal__form">
+            <input class="subscribe-modal__input"
+                   type="email"
+                   placeholder="Enter your email"
+                   aria-label="Email"
+                   required/>
+            <button class="subscribe-modal__btn"
+                    type="submit">
+                Submit
+            </button>
+
+        </form>
+
+    </div>
+</dialog>
+
+
+<dialog class="success-modal" id="success-modal">
+
+    <button class="success-modal__close"
+            type="button"
+            aria-label="Close modal">
+        ✕
+    </button>
+    <img class="success-modal__image"
+         src="./images/chocolate.png"
+         alt="Chocolate"/>
+
+    <div class="success-modal__content">
+
+        <h2 class="success-modal__title">
+            THANK YOU!
+        </h2>
+        <p class="success-modal__text">
+            Thank you for your interest in our chocolate!
+        </p>
+
+    </div>
+
+</dialog>
+
+    <script src="./js/header.js"></script>
+    <script src="./js/modal.js"></script>
   </body>
 </html>

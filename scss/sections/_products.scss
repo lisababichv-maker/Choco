@@ -6,21 +6,25 @@
         display: flex;
         flex-direction: column;
         align-items: center;
+        box-sizing: border-box;
     }
 
     &__title {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 117%;
+        letter-spacing: -0.03em;
         text-align: center;
+        text-transform: uppercase;
+        color: #111111;
+
         margin: 0;
         margin-bottom: 50px;
 
         span {
-           color: #fd9222;
+            color: #FD9222;
         }
-    }
-
-    &__slider {
-        position: relative;
-        width: 100%;
     }
 
     &__viewport {
@@ -31,11 +35,12 @@
     &__list {
         display: flex;
         align-items: stretch;
-        justify-content: center;
+        justify-content: flex-start;
         gap: 18px;
 
+        width: max-content;
         list-style: none;
-        margin: 0;
+        margin: 0 auto;
         padding: 0;
     }
 
@@ -44,15 +49,15 @@
         flex-direction: column;
         align-items: center;
         flex-shrink: 0;
+        box-sizing: border-box;
 
         width: 270px;
         height: 364px;
-        box-sizing: border-box;
+        padding: 32px 20px;
 
-        padding-top: 32px;
-        padding-bottom: 32px;
-        padding-left: 20px;
-        padding-right: 20px;
+        border: 1px solid rgba(17, 17, 17, 0.1);
+        border-radius: 15px;
+        background-color: #ffffff;
     }
 
     &__image {
@@ -61,18 +66,34 @@
         flex-shrink: 0;
 
         width: 230px;
+        max-width: 100%;
         height: 201px;
         margin-bottom: 8px;
     }
 
     &__name {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 133%;
+        letter-spacing: -0.02em;
         text-align: center;
+        text-transform: uppercase;
+        color: #111111;
+
         margin: 0;
         margin-bottom: 2px;
     }
 
     &__type {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 117%;
+        letter-spacing: -0.02em;
         text-align: center;
+        color: rgba(17, 17, 17, 0.7);
+
         margin: 0;
         margin-bottom: 18px;
     }
@@ -87,10 +108,28 @@
         width: 94px;
         height: 33px;
         padding: 0;
-    }
 
-    &__zone {
-        display: none;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+        font-size: 14px;
+        color: #111111;
+
+        background-color: #FAFAFA;
+        border: 1px solid rgba(17, 17, 17, 0.1);
+        border-radius: 100px;
+        cursor: pointer;
+
+        transition:
+            background-color 250ms ease,
+            color 250ms ease,
+            border-color 250ms ease;
+
+        &:hover,
+        &:focus-visible {
+            background-color: #FD9222;
+            border-color: #FD9222;
+            color: #FFFFFF;
+        }
     }
 
     &__pagination {
@@ -110,10 +149,83 @@
         height: 13px;
         border-radius: 50%;
 
+        background-color: rgba(17, 17, 17, 0.1);
+
+        transition:
+            width 250ms ease,
+            background-color 250ms ease;
+
         &--active {
             width: 28px;
             height: 13px;
             border-radius: 100px;
+            background-color: #FD9222;
+        }
+    }
+
+
+    // ==========================
+    // TABLET
+    // ==========================
+
+    @media (max-width: 1199px) {
+        padding-bottom: 100px;
+
+        .container {
+            width: 100%;
+            max-width: 768px;
+
+            margin: 0 auto;
+            padding-left: 32px;
+            padding-right: 32px;
+        }
+
+        &__viewport {
+            width: 100%;
+            max-width: 704px;
+        }
+
+        &__list {
+            justify-content: flex-start;
+            margin: 0;
+        }
+
+        &__item {
+            width: 270px;
+            height: 364px;
+        }
+    }
+
+
+    // ==========================
+    // MOBILE
+    // ==========================
+
+    @media (max-width: 767px) {
+        padding-bottom: 72px;
+
+        .container {
+            width: 100%;
+            max-width: 375px;
+
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+
+        &__title {
+            font-size: 20px;
+            line-height: 120%;
+            margin-bottom: 32px;
+        }
+
+        &__viewport {
+            max-width: 270px;
+            touch-action: pan-y;
+        }
+
+        &__item {
+            width: 270px;
+            height: 364px;
         }
     }
 }

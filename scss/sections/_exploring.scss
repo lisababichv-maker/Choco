@@ -1,0 +1,160 @@
+
+.exploring {
+    width: 100%;
+    min-height: 370px;
+    box-sizing: border-box;
+
+    margin-top: 0;
+    margin-bottom: 0;
+
+    padding-top: 72px;
+    padding-bottom: 72px;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.2),
+            rgba(0, 0, 0, 0.2)
+        ),
+        url("../images/cooking.jpg");
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+    }
+
+    &__title {
+        width: 378px;
+        max-width: 100%;
+
+        margin-top: 0;
+        margin-bottom: 24px;
+
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 117%;
+        letter-spacing: -0.03em;
+        text-align: center;
+        text-transform: uppercase;
+        color: #FFFFFF;
+    }
+
+    &__text {
+        width: 467px;
+        max-width: 100%;
+
+        margin-top: 0;
+        margin-bottom: 24px;
+
+        font-family: "Montserrat", sans-serif;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 129%;
+        letter-spacing: -0.02em;
+        text-align: center;
+        color: #FFFFFF;
+    }
+
+    &__btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: 172px;
+        height: 50px;
+
+        box-sizing: border-box;
+
+        padding-top: 14px;
+        padding-bottom: 14px;
+        padding-left: 40px;
+        padding-right: 40px;
+
+        border: none;
+        border-radius: 100px;
+        background-color: #FD9222;
+
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+        font-size: 18px;
+        color: #FFFFFF;
+
+        cursor: pointer;
+
+        transition: color 250ms ease,
+                    background-color 250ms ease;
+
+        &:hover,
+        &:focus-visible {
+            background-color: #FCF1E0;
+            color: #FD9222;
+        }
+    }
+
+    @media (max-width: 1199px) {
+        min-height: 370px;
+
+        padding-top: 72px;
+        padding-bottom: 72px;
+
+        .container {
+            width: 100%;
+            max-width: 768px;
+
+            margin-left: auto;
+            margin-right: auto;
+
+            padding-left: 32px;
+            padding-right: 32px;
+        }
+    }
+
+    @media (max-width: 767px) {
+        min-height: 370px;
+
+        padding-top: 62px;
+        padding-bottom: 62px;
+
+        .container {
+            width: 100%;
+            max-width: 375px;
+
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+
+        &__title {
+            width: 291px;
+
+            font-size: 20px;
+            line-height: 120%;
+
+            margin-bottom: 24px;
+        }
+
+        &__text {
+            width: 326px;
+
+            margin-bottom: 24px;
+        }
+
+        &__btn {
+            width: 128px;
+            height: 41px;
+
+            padding-top: 12px;
+            padding-bottom: 12px;
+            padding-left: 28px;
+            padding-right: 28px;
+
+            font-size: 14px;
+        }
+    }
+}
